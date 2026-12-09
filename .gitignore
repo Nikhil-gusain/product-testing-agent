@@ -1,0 +1,25 @@
+# Python virtualenvs & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime QA state & target reports (generated inside tested projects)
+.qa-runner/
+product-context/
+runs/
+
+# Secrets, tokens & local environment files
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*secret*
+
+# OS / Editor / Logs
+.DS_Store
+Thumbs.db
+*.log
